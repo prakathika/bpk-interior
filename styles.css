@@ -407,6 +407,38 @@ body {
     color: var(--light-orange);
 }
 
+.hidden-project {
+    display: none;
+}
+
+.view-more-container {
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.view-more-btn {
+    padding: 1rem 3rem;
+    background: var(--primary-orange);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+}
+
+.view-more-btn:hover {
+    background: var(--dark-orange);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4);
+}
+
+.view-more-btn.hide {
+    display: none;
+}
+
 /* Testimonials Section */
 .testimonials {
     padding: 5rem 0;

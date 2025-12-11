@@ -85,3 +85,22 @@ document.querySelectorAll('.info-card').forEach(card => {
     card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
     observer.observe(card);
 });
+
+// View More Projects functionality
+const viewMoreBtn = document.getElementById('viewMoreBtn');
+if (viewMoreBtn) {
+    viewMoreBtn.addEventListener('click', function() {
+        const hiddenProjects = document.querySelectorAll('.hidden-project');
+        hiddenProjects.forEach(project => {
+            project.style.display = 'block';
+            project.classList.remove('hidden-project');
+            // Trigger animation
+            setTimeout(() => {
+                project.style.opacity = '1';
+                project.style.transform = 'translateY(0)';
+            }, 10);
+        });
+        // Hide the button after showing all
+        this.classList.add('hide');
+    });
+}
