@@ -19,7 +19,9 @@
                     <span class="logo-letter">P</span>
                     <span class="logo-letter">K</span>
                 </div>
-                <span class="brand-text">BPK INTERIOR</span>
+                <div class="brand-text-container">
+                    <span class="brand-text-full"><span class="highlight-company">BPK INTERIOR DECORATORS</span></span>
+                </div>
             </div>
             <div class="nav-links">
                 <a href="#home">Home</a>
@@ -32,32 +34,159 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <div class="hero-text">
-                <h1 class="hero-title">Interior Design Excellence</h1>
-                <p class="hero-subtitle">Transform your living spaces into the epitome of luxury and sophistication with our expert interior design services</p>
-                <p class="hero-owner">By B. Ukarapandian</p>
-                <a href="#contact" class="cta-button">Start Your Project</a>
-                <div class="hero-stats">
-                    <div class="stat-item">
-                        <h3>500+</h3>
-                        <p>Projects Complete</p>
-                    </div>
-                    <div class="stat-item">
-                        <h3>450+</h3>
-                        <p>Satisfied Clients</p>
-                    </div>
-                    <div class="stat-item">
-                        <h3>15+</h3>
-                        <p>Years Experience</p>
+    <!-- Hero Carousel Section -->
+    <section id="home" class="hero-carousel">
+        <div class="hero-slider">
+            <!-- Slide 1 -->
+            <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1920');">
+                <div class="hero-overlay"></div>
+                <div class="container hero-content-center">
+                    <div class="hero-text-center">
+                        <h1 class="hero-title-large">Transforming spaces into <span class="highlight-text">extraordinary experience</span></h1>
+                        <h2 class="hero-subtitle-large">with BPK Interior Decorators</h2>
+                        <p class="hero-description">Innovative interior designs that blend functionality with elegance. We create spaces that reflect your personality and lifestyle.</p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="hero-btn primary-btn">View Our Work →</a>
+                            <a href="#services" class="hero-btn secondary-btn">Services →</a>
+                        </div>
+                        <p class="hero-owner-text">By B. Ukarapandian</p>
                     </div>
                 </div>
             </div>
-            <div class="hero-image">
-                <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800" alt="Modern Interior Design">
+
+            <!-- Slide 2 -->
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920');">
+                <div class="hero-overlay"></div>
+                <div class="container hero-content-center">
+                    <div class="hero-text-center">
+                        <h1 class="hero-title-large">Premium <span class="highlight-text">Gypsum Board Ceiling</span></h1>
+                        <h2 class="hero-subtitle-large">Designs that elevate your space</h2>
+                        <p class="hero-description">Expert gypsum board ceiling installations with contemporary designs. Creating stunning false ceilings for modern homes and offices.</p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="hero-btn primary-btn">View Our Work →</a>
+                            <a href="#services" class="hero-btn secondary-btn">Services →</a>
+                        </div>
+                        <p class="hero-owner-text">By B. Ukarapandian</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1920');">
+                <div class="hero-overlay"></div>
+                <div class="container hero-content-center">
+                    <div class="hero-text-center">
+                        <h1 class="hero-title-large">Elegant <span class="highlight-text">POP Ceiling & Cornice</span></h1>
+                        <h2 class="hero-subtitle-large">Timeless sophistication for your interiors</h2>
+                        <p class="hero-description">Sophisticated plaster of paris ceiling designs with intricate cornice work. Adding classic elegance and charm to every room.</p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="hero-btn primary-btn">View Our Work →</a>
+                            <a href="#services" class="hero-btn secondary-btn">Services →</a>
+                        </div>
+                        <p class="hero-owner-text">By B. Ukarapandian</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=1920');">
+                <div class="hero-overlay"></div>
+                <div class="container hero-content-center">
+                    <div class="hero-text-center">
+                        <h1 class="hero-title-large">Modern <span class="highlight-text">Partition Solutions</span></h1>
+                        <h2 class="hero-subtitle-large">Creating functional spaces with style</h2>
+                        <p class="hero-description">Professional aluminum and gypsum partition systems for homes and offices. Smart space division that enhances aesthetics.</p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="hero-btn primary-btn">View Our Work →</a>
+                            <a href="#services" class="hero-btn secondary-btn">Services →</a>
+                        </div>
+                        <p class="hero-owner-text">By B. Ukarapandian</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carousel Navigation -->
+        <button class="hero-nav hero-prev" aria-label="Previous slide">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M15 18l-6-6 6-6"/>
+            </svg>
+        </button>
+        <button class="hero-nav hero-next" aria-label="Next slide">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M9 18l6-6-6-6"/>
+            </svg>
+        </button>
+
+        <!-- Carousel Indicators -->
+        <div class="hero-indicators">
+            <button class="hero-dot active" data-slide="0"></button>
+            <button class="hero-dot" data-slide="1"></button>
+            <button class="hero-dot" data-slide="2"></button>
+            <button class="hero-dot" data-slide="3"></button>
+        </div>
+    </section>
+
+    <!-- Crafting Beautiful Spaces Section -->
+    <section class="crafting-spaces">
+        <div class="container">
+            <div class="crafting-content">
+                <div class="crafting-text">
+                    <h2 class="crafting-title">Crafting Beautiful Spaces</h2>
+                    
+                    <p class="crafting-description">At BPK Interior Decorators, we believe that great design can transform lives. Our passionate team of designers and craftsmen work together to create interiors that are not just beautiful, but also functional and personalized to your unique needs.</p>
+                    
+                    <div class="crafting-features">
+                        <div class="feature-item">
+                            <span class="check-icon">✓</span>
+                            <p>Personalized design solutions tailored to your lifestyle</p>
+                        </div>
+                        <div class="feature-item">
+                            <span class="check-icon">✓</span>
+                            <p>Expert craftsmanship with attention to every detail</p>
+                        </div>
+                        <div class="feature-item">
+                            <span class="check-icon">✓</span>
+                            <p>Innovative design concepts that stand the test of time</p>
+                        </div>
+                        <div class="feature-item">
+                            <span class="check-icon">✓</span>
+                            <p>Comprehensive project management from concept to completion</p>
+                        </div>
+                    </div>
+
+                    <div class="crafting-stats">
+                        <div class="crafting-stat">
+                            <h3>15+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="crafting-stat">
+                            <h3>500+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="crafting-stat">
+                            <h3>100%</h3>
+                            <p>Client Satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="crafting-images">
+                    <div class="image-grid">
+                        <div class="grid-item">
+                            <img src="IMAGES BPK/WhatsApp Image 2025-12-11 at 8.40.07 PM (2).jpeg" alt="Premium Ceiling Work">
+                        </div>
+                        <div class="grid-item">
+                            <img src="IMAGES BPK/WhatsApp Image 2025-12-11 at 8.40.10 PM (3).jpeg" alt="Modern Interior Design">
+                        </div>
+                        <div class="grid-item">
+                            <img src="IMAGES BPK/WhatsApp Image 2025-12-11 at 8.40.14 PM (2).jpeg" alt="Contemporary Living Space">
+                        </div>
+                        <div class="grid-item">
+                            <img src="IMAGES BPK/WhatsApp Image 2025-12-11 at 8.40.18 PM (1).jpeg" alt="Elegant Interior Finish">
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -88,42 +217,83 @@
     <section id="services" class="services">
         <div class="container">
             <h2 class="section-title">Our Services</h2>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">🏗️</div>
+            <p class="section-subtitle">Professional interior solutions with attention to detail and quality craftsmanship</p>
+            
+            <!-- Featured Services with Images -->
+            <div class="featured-services">
+                <div class="featured-service-card">
+                    <div class="featured-service-image">
+                        <img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format&fit=crop&w=800&q=80" alt="Modular Kitchen">
+                    </div>
+                    <div class="featured-service-content">
+                        <h3>Modular Kitchen</h3>
+                        <p>Custom modular kitchen solutions that blend functionality with aesthetics. We design kitchens that make cooking a delightful experience.</p>
+                        <a href="#contact" class="service-link">Get a Quote →</a>
+                    </div>
+                </div>
+                <div class="featured-service-card">
+                    <div class="featured-service-image">
+                        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=80" alt="TV Unit Design">
+                    </div>
+                    <div class="featured-service-content">
+                        <h3>TV Unit Design</h3>
+                        <p>Contemporary TV unit designs that serve as the focal point of your living space while providing ample storage and display options.</p>
+                        <a href="#contact" class="service-link">Get a Quote →</a>
+                    </div>
+                </div>
+                <div class="featured-service-card">
+                    <div class="featured-service-image">
+                        <img src="ward img.jpg" alt="Wardrobe Solutions">
+                    </div>
+                    <div class="featured-service-content">
+                        <h3>Wardrobe Solutions</h3>
+                        <p>Custom-designed wardrobes that maximize storage space while complementing your bedroom aesthetics with modern designs.</p>
+                        <a href="#contact" class="service-link">Get a Quote →</a>
+                    </div>
+                </div>
+                <div class="featured-service-card">
+                    <div class="featured-service-image">
+                        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80" alt="Office Interior">
+                    </div>
+                    <div class="featured-service-content">
+                        <h3>Office Interior</h3>
+                        <p>Professional office interior designs that create productive work environments with optimal space utilization and modern aesthetics.</p>
+                        <a href="#contact" class="service-link">Get a Quote →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Services Grid -->
+            <div class="services-grid-icon">
+                <div class="service-icon-card">
+                    <div class="service-icon-box">🏗️</div>
+                    <h3>Interior Works</h3>
+                    <p>Comprehensive interior solutions for residential and commercial spaces with expert craftsmanship.</p>
+                </div>
+                <div class="service-icon-card">
+                    <div class="service-icon-box">🏭</div>
                     <h3>Gyp Board Ceiling</h3>
-                    <p>Premium quality gypsum board ceiling installations for modern aesthetics. False ceiling, gypsum ceiling design, gypsum board partition.</p>
-                    <div class="service-keywords">Keywords: Gypsum Ceiling, False Ceiling, Gyp Board Work, Ceiling Design Tirupur</div>
+                    <p>Professional services with attention to detail and quality craftsmanship.</p>
                 </div>
-                <div class="service-card">
-                    <div class="service-icon">✨</div>
-                    <h3>Plaster of Paris Ceiling & Cornice</h3>
-                    <p>Elegant POP ceiling designs with intricate cornice work. Expert POP false ceiling, cornice design, and decorative molding.</p>
-                    <div class="service-keywords">Keywords: POP Ceiling, POP Work, Cornice Design, Plaster Ceiling Tirupur</div>
+                <div class="service-icon-card">
+                    <div class="service-icon-box">🏢</div>
+                    <h3>Builders and Developers</h3>
+                    <p>Professional services with attention to detail and quality craftsmanship.</p>
                 </div>
-                <div class="service-card">
-                    <div class="service-icon">🎨</div>
-                    <h3>Wall Patti</h3>
-                    <p>Decorative wall patti solutions for enhanced interior appeal. Wall molding, decorative panels, and wall design services.</p>
-                    <div class="service-keywords">Keywords: Wall Patti, Wall Panel, Wall Decoration, Interior Wall Design</div>
+                <div class="service-icon-card">
+                    <div class="service-icon-box">✨</div>
+                    <h3>POP Ceiling & Cornice Work</h3>
+                    <p>Professional services with attention to detail and quality craftsmanship.</p>
                 </div>
-                <div class="service-card">
-                    <div class="service-icon">🚪</div>
-                    <h3>Gyp Board Partition</h3>
-                    <p>Space-efficient partition solutions for homes and offices. Drywall partition, gypsum wall partition, room dividers.</p>
-                    <div class="service-keywords">Keywords: Gypsum Partition, Drywall, Office Partition, Room Divider Tirupur</div>
+                <div class="service-icon-card">
+                    <div class="service-icon-box">🎨</div>
+                    <h3>PVC and Modular Work</h3>
+                    <p>Professional services with attention to detail and quality craftsmanship.</p>
                 </div>
-                <div class="service-card">
-                    <div class="service-icon">🏢</div>
-                    <h3>Aluminium Partition</h3>
-                    <p>Durable and modern aluminium partition systems. Glass partition, aluminum frame work, office glass partition.</p>
-                    <div class="service-keywords">Keywords: Aluminum Partition, Glass Partition, Office Partition, Metal Frame Work</div>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">🛠️</div>
-                    <h3>All Interior Works</h3>
-                    <p>Complete interior decoration and renovation services. Residential & commercial interiors, complete home interiors, interior contractors.</p>
-                    <div class="service-keywords">Keywords: Interior Decorator, Interior Contractor, Home Interior, Office Interior Tirupur</div>
+                <div class="service-icon-card">
+                    <div class="service-icon-box">🚪</div>
+                    <h3>Aluminium and Partition Work</h3>
+                    <p>Professional services with attention to detail and quality craftsmanship.</p>
                 </div>
             </div>
         </div>
@@ -196,6 +366,27 @@
                     <div class="project-overlay">
                         <h3>Gypsum Board Work</h3>
                         <p>Professional Installation</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="IMAGES BPK/WhatsApp Image 2025-12-11 at 8.40.06 PM.jpeg" alt="POP Design">
+                    <div class="project-overlay">
+                        <h3>POP Design Work</h3>
+                        <p>Decorative Ceiling</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="IMAGES BPK/WhatsApp Image 2025-12-11 at 8.40.09 PM.jpeg" alt="Wall Partition">
+                    <div class="project-overlay">
+                        <h3>Wall Partition</h3>
+                        <p>Elegant Space Division</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="IMAGES BPK/WhatsApp Image 2025-12-11 at 8.40.12 PM.jpeg" alt="Interior Design">
+                    <div class="project-overlay">
+                        <h3>Interior Design</h3>
+                        <p>Complete Makeover</p>
                     </div>
                 </div>
                 <div class="project-card hidden-project">
@@ -527,6 +718,97 @@
         </div>
     </section>
 
+    <!-- 3D Menu Carousel Section -->
+    <section id="menu" class="menu-carousel-section">
+        <div class="container">
+            <h2 class="section-title">Our Service Portfolio</h2>
+            <p class="section-subtitle">Explore our premium interior services in stunning 3D</p>
+            
+            <div class="carousel-container">
+                <div class="carousel-3d">
+                    <div class="carousel-item active" data-index="0">
+                        <div class="carousel-card">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=800&fit=crop" alt="Luxury Living Room">
+                            <div class="carousel-content">
+                                <h3>Luxury Living Rooms</h3>
+                                <p>Premium gypsum ceiling & elegant wall designs</p>
+                                <span class="service-tag">Interior Design</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item" data-index="1">
+                        <div class="carousel-card">
+                            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&h=800&fit=crop" alt="Modern Bedroom">
+                            <div class="carousel-content">
+                                <h3>Modern Bedrooms</h3>
+                                <p>POP ceiling with sophisticated cornice work</p>
+                                <span class="service-tag">Bedroom Interior</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item" data-index="2">
+                        <div class="carousel-card">
+                            <img src="https://images.unsplash.com/photo-1556912173-46c336c7fd55?w=600&h=800&fit=crop" alt="Contemporary Kitchen">
+                            <div class="carousel-content">
+                                <h3>Contemporary Kitchens</h3>
+                                <p>Modular designs with premium finishes</p>
+                                <span class="service-tag">Kitchen Design</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item" data-index="3">
+                        <div class="carousel-card">
+                            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&h=800&fit=crop" alt="Office Spaces">
+                            <div class="carousel-content">
+                                <h3>Office Spaces</h3>
+                                <p>Aluminum partitions & professional interiors</p>
+                                <span class="service-tag">Commercial</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item" data-index="4">
+                        <div class="carousel-card">
+                            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&h=800&fit=crop" alt="False Ceiling">
+                            <div class="carousel-content">
+                                <h3>False Ceiling Designs</h3>
+                                <p>Gyp board & POP ceiling installations</p>
+                                <span class="service-tag">Ceiling Work</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                   
+                </div>
+                
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 18l-6-6 6-6"/>
+                        </svg>
+                    </button>
+                    <button class="carousel-btn next-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 18l6-6-6-6"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <div class="carousel-indicators">
+                    <span class="indicator active" data-index="0"></span>
+                    <span class="indicator" data-index="1"></span>
+                    <span class="indicator" data-index="2"></span>
+                    <span class="indicator" data-index="3"></span>
+                    <span class="indicator" data-index="4"></span>
+                    <span class="indicator" data-index="5"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
@@ -559,6 +841,22 @@
                             <p><a href="https://wa.me/919865032766" target="_blank">Click to Chat</a></p>
                         </div>
                     </div>
+                    <div class="info-card services-list-card">
+                        <div class="info-icon">🛠️</div>
+                        <div class="info-text">
+                            <h3>Our Services</h3>
+                            <ul class="services-list">
+                                <li>• Cupboard Works</li>
+                                <li>• Home Interiors</li>
+                                <li>• Home Renovations</li>
+                                <li>• Hotel Interiors</li>
+                                <li>• Industrial Construction Works</li>
+                                <li>• Industrial Interiors</li>
+                                <li>• Interior Design</li>
+                                <li>• Civil Construction Works</li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
                 <div class="contact-form">
                     <h3>Send us a Message</h3>
@@ -566,6 +864,18 @@
                         <input type="text" placeholder="Your Name" required>
                         <input type="tel" placeholder="Your Phone" required>
                         <input type="email" placeholder="Your Email" required>
+                        <select required>
+                            <option value="" disabled selected>Select a Service</option>
+                            <option value="Modular Kitchen">Modular Kitchen</option>
+                            <option value="TV Unit Design">TV Unit Design</option>
+                            <option value="Wardrobe Solutions">Wardrobe Solutions</option>
+                            <option value="Office Interior">Office Interior</option>
+                            <option value="Gyp Board Ceiling">Gyp Board Ceiling</option>
+                            <option value="POP Ceiling & Cornice Work">POP Ceiling & Cornice Work</option>
+                            <option value="PVC and Modular Work">PVC and Modular Work</option>
+                            <option value="Aluminium and Partition Work">Aluminium and Partition Work</option>
+                            <option value="Other">Other Services</option>
+                        </select>
                         <textarea placeholder="Tell us about your project" rows="5" required></textarea>
                         <button type="submit" class="submit-button">Get Free Consultation</button>
                     </form>
@@ -589,7 +899,7 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-col">
-                    <h3>BPK Interior Decorators</h3>
+                    <h3 class="footer-company-name"><span class="highlight-orange">BPK INTERIOR DECORATORS</span></h3>
                     <p>Your trusted partner for premium interior solutions in Tirupur.</p>
                 </div>
                 <div class="footer-col">
@@ -600,10 +910,20 @@
                     <a href="#contact">Contact</a>
                 </div>
                 <div class="footer-col">
+                    <h4>Our Services</h4>
+                    <p>• Modular Kitchen</p>
+                    <p>• TV Unit Design</p>
+                    <p>• Wardrobe Solutions</p>
+                    <p>• Gyp Board Ceiling</p>
+                    <p>• POP Ceiling & Cornice</p>
+                    <p>• Aluminium Partition</p>
+                </div>
+                <div class="footer-col">
                     <h4>Contact</h4>
                     <p>📞 98650 32766</p>
                     <p>📞 97888 33331</p>
-                    <p>📍 Tirupur - 641 602</p>
+                    <p>✉️ bpkinterior@gmail.com</p>
+                    <p>📍 8/625 E, Nandavanathottam,<br>Neruperichal Road, Pooluvapatti,<br>TIRUPUR - 641 602</p>
                 </div>
             </div>
             <div class="footer-bottom">
@@ -611,6 +931,14 @@
             </div>
         </div>
     </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919865032766" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <svg width="60" height="60" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="16" fill="#25D366"/>
+            <path d="M23.5 8.5C22.1 7.1 20.2 6.3 18.2 6.3C13.9 6.3 10.4 9.8 10.4 14.1C10.4 15.6 10.8 17 11.5 18.3L10.3 22.7L14.8 21.5C16 22.1 17.4 22.5 18.8 22.5C23.1 22.5 26.6 19 26.6 14.7C26.6 12.7 25.8 10.8 23.5 8.5ZM18.2 21.1C17 21.1 15.8 20.7 14.8 20.1L14.6 20L12.1 20.6L12.7 18.2L12.5 17.9C11.8 16.9 11.5 15.7 11.5 14.5C11.5 10.5 14.7 7.3 18.7 7.3C20.6 7.3 22.4 8.1 23.7 9.4C25 10.7 25.8 12.5 25.8 14.4C25.8 18.4 22.6 21.1 18.2 21.1ZM22.5 16.3C22.3 16.2 21.2 15.7 21 15.6C20.8 15.5 20.7 15.5 20.5 15.7C20.4 15.9 20 16.3 19.9 16.5C19.8 16.6 19.6 16.7 19.5 16.6C19.3 16.5 18.7 16.3 18 15.7C17.5 15.2 17.1 14.6 17 14.4C16.9 14.2 17 14.1 17.1 14C17.2 13.9 17.3 13.7 17.4 13.6C17.5 13.5 17.5 13.4 17.6 13.3C17.7 13.2 17.6 13 17.6 12.9C17.6 12.8 17.1 11.7 16.9 11.3C16.7 10.9 16.5 11 16.4 11H16C15.9 11 15.7 11 15.5 11.2C15.3 11.4 14.8 11.9 14.8 13C14.8 14.1 15.6 15.2 15.7 15.3C15.8 15.4 17.1 17.5 19.1 18.4C19.6 18.6 20 18.8 20.3 18.9C20.8 19.1 21.3 19.1 21.7 19C22.1 19 23 18.6 23.2 18.2C23.4 17.8 23.4 17.4 23.3 17.4C23.2 17.3 22.7 17.4 22.5 16.3Z" fill="white"/>
+        </svg>
+    </a>
 
     <script src="script.js"></script>
 </body>
